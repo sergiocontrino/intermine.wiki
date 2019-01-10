@@ -1,8 +1,9 @@
-### BioJava upgrade notes.
+## BioJava upgrade notes.
 
 we upgraded from biojava 1.7.1 to biojava 4.2.0
-
 [update jar, and classpath in bio/sources/fasta/.classpath]
+
+### For mines which have their custom fasta parsing:
 
 you should update your **FastaLoaderTask.java** following what done in the intermine one, in particular
 in the `processFile` method use the new `FastaReader` 
