@@ -14,7 +14,7 @@ note a few name changes in methods, e.g. in the `bioJavaSequence` class
 
 * .seqString() -> .getSequenceAsString()
 * .length() -> .getLength()
-* .getName -> .getAccession().getID() [[e.g.](https://github.com/intermine/intermine/blob/dev/bio/sources/fasta/src/main/java/org/intermine/bio/dataconversionhttps://github.com/sergiocontrino/intermine/blob/7da96233b222d2d502c56df760ac77900bfc19bb/bio/sources/fasta/main/src/org/intermine/bio/dataconversion/UniProtFastaLoaderTask.java#L36/FastaLoaderTask.java#L409)]
+* .getName -> .getAccession().getID() [[e.g.](https://github.com/intermine/intermine/blob/dev/bio/sources/fasta/src/main/java/org/intermine/bio/dataconversionhttps://github.com/sergiocontrino/intermine/blob/7da96233b222d2d502c56df760ac77900bfc19bb/bio/sources/fasta/main/src/org/intermine/bio/dataconversion/FastaLoaderTask.java#L409)]
 
 If you were using the old `Annotation` class to get the header, like in 
 
