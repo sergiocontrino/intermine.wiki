@@ -31,6 +31,16 @@ createdb -h localhost -U modmine userprofile-ithrivemine
 6) if you need additional sources (not available in the core intermine, see https://github.com/intermine/intermine/tree/dev/bio/sources):
 a) create a new repository e.g. irismine-sources
 b) for each new source you need to load:
-
+- create a skeleton for the loader of the source
+use the script /intermine-scripts/make_source $SOURCE_NAME $SOURCE_TYPE
+where SOURCE_TYPE can be:
+Source type	When to use?
+db	To load data directly from another database
+gff	for GFF files
+fasta	for FASTA files
+obo	for Ontology files
+custom-file	If you have a data file and want to parse using Java
+intermine-items-xml-file	If you have a data file and want to parse using a language other than Java
+intermine-items-large-xml-file	Same as above but the file is very very large
   
 
