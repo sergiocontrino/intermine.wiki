@@ -43,4 +43,14 @@ custom-file	If you have a data file and want to parse using Java
 intermine-items-xml-file	If you have a data file and want to parse using a language other than Java
 intermine-items-large-xml-file	Same as above but the file is very very large
   
+7) decide if you want to run any post-process (see https://intermine.readthedocs.io/en/latest/database/database-building/post-processing/)
+
+8) Set up the solr search index (see https://intermine.readthedocs.io/en/latest/system-requirements/software/solr/)
+
+9) build your mine
+use project_build 
+
+10) deploy your webapp
+- tomcat is running
+- from your irismine directory run ./gradlew cargoDeployRemote (the first time) or ./gradlew cargoRedeployRemote after that
 
