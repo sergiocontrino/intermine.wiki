@@ -13,6 +13,9 @@ Perl	        5.8.8	run build scripts
 Maven	        3.0.5	manage local dependencies
 SOLR	        7.2.1	search engine
 ```
+We also require an already created  postgres user for the various databases.
+
+Alternatively sudo powers to create the user as postgres
 
 #### 1) choose a name
 e.g. Iris
