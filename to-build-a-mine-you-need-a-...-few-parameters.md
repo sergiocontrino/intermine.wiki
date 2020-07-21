@@ -8,6 +8,8 @@ name
 > *  webapp loc
 > *  userprofile adm
 
+_Note: we can assume defaults for a few of those_
+
 - project.xml 
 list of sources and locations (in general: 1 source -> 1 directory)
 
